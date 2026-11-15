@@ -61,12 +61,12 @@
   <a href="/">Home</a>
   <a href="/services">Services</a>
   <a href="#pricing">Pricing</a>
-  <a href="#how-it-works">How It Works</a>
+  <a href="#process">How It Works</a>
   <a href="#why-99wash">Why 99Wash</a>
   <a href="/contact-us">Contact</a>
 </nav>
 
-<a class="button button-primary header-book" href="#booking" >
+<a class="button button-primary header-book" (click)="bookPickupForm.openPopup()" >
   Book a Pickup
 </a>
 
@@ -98,7 +98,7 @@
 <a href="/" (click)="closeMenu()">Home</a>
 <a href="/services" (click)="closeMenu()">Services</a>
 <a href="#pricing" (click)="closeMenu()">Pricing</a>
-<a href="#how-it-works" (click)="closeMenu()">How It Works</a>
+<a href="#process" (click)="closeMenu()">How It Works</a>
 <a href="#why-99wash" (click)="closeMenu()">Why 99Wash</a>
 <a href="/contact-us" (click)="closeMenu()">Contact</a>
 

@@ -7,7 +7,7 @@
 
         <h1>
           India’s Smarter Choice for
-          <span>Fresh, Affordable Laundry.</span>
+          <span>Fresh, Affordable Laundry with Best Quality.</span>
         </h1>
 
         <p class="hero-description">
@@ -17,7 +17,7 @@
         </p>
 
         <div class="hero-actions">
-          <a class="button button--orange" routerLink="/booking">
+          <a class="button button--orange" (click)="bookPickupForm.openPopup()">
             Book a Pickup
           </a>
 
@@ -80,7 +80,7 @@
             <div>
               <h2>Ready for fresher clothes?</h2>
               <p>Let 99Wash take the hassle out of laundry.</p>
-            </div><a class="button button--orange" href="#booking">Book Your Pickup </a>
+            </div><a class="button button--orange" (click)="bookPickupForm.openPopup()">Book Your Pickup </a>
           </div>
         </div>
       </section>
