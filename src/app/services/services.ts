@@ -215,4 +215,63 @@ footwear = [
 ];
 
 
+priceTabs = [
+  { key: 'women', label: 'Women', icon: 'bi bi-person-standing-dress' },
+  { key: 'men', label: 'Men', icon: 'bi bi-person-standing' },
+  { key: 'kids', label: 'Kids', icon: 'bi bi-balloon' },
+  { key: 'household', label: 'Household', icon: 'bi bi-house' },
+   { key: 'shoe', label: 'Footwear', icon: 'fa-shoe-prints' },
+];
+
+activeCategory = 'women';
+searchTerm = '';
+
+get activeCategoryLabel(): string {
+  return this.priceTabs.find(
+    tab => tab.key === this.activeCategory
+  )?.label || 'Women';
+}
+
+get activeItems() {
+  switch (this.activeCategory) {
+    case 'men':
+      return this.mensClothes;
+    case 'kids':
+      return this.kidsClothes;
+    case 'household':
+      return this.houseHold;
+    case 'shoe':
+      return this.footwear
+    default:
+      return this.womensClothes;
+  }
+}
+
+get filteredItems() {
+  const search = this.searchTerm.trim().toLowerCase();
+
+  return this.activeItems.filter(item =>
+    item.name.toLowerCase().includes(search)
+  );
+}
+
+selectCategory(category: string) {
+  this.activeCategory = category;
+  this.searchTerm = '';
+
+  const searchInput = document.querySelector(
+    '.price-search input'
+  ) as HTMLInputElement;
+
+  if (searchInput) {
+    searchInput.value = '';
+  }
+}
+
+onSearch(event: Event) {
+  this.searchTerm = (
+    event.target as HTMLInputElement
+  ).value;
+}
+
 }

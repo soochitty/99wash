@@ -11,5 +11,98 @@
 
 
 
+<section class="price-section">
+  <div class="price-container">
+
+    <!-- Heading -->
+    <div class="price-heading">
+      <span class="section-tag">99WASH • PRICE GUIDE</span>
+      <h2>Our <span>Price List</span></h2>
+      <p>Quality laundry and dry cleaning at prices you'll love.</p>
+    </div>
+
+    <!-- Search -->
+    <div class="price-search">
+      <i class="bi bi-search"></i>
+      <input
+        type="text"
+        placeholder="Search for an item..."
+        (input)="onSearch($event)"
+      />
+    </div>
+
+    <!-- Category Tabs -->
+
+<div class="price-tabs">
+  <button
+    *ngFor="let tab of priceTabs"
+    [class.active]="activeCategory === tab.key"
+    (click)="selectCategory(tab.key)">
+    <i [class]="tab.icon"></i>
+    <span>{{ tab.label }}</span>
+  </button>
+</div>
+
+
+    <!-- Price List -->
+    <div class="price-card">
+
+      <div class="price-card-heading">
+        <div>
+          <span class="category-label">OUR SERVICES</span>
+          <h3>{{ activeCategoryLabel }}</h3>
+        </div>
+        <span class="item-count">
+          {{ filteredItems.length }} Items
+        </span>
+      </div>
+
+      <div class="price-table-heading">
+        <span>ITEM DESCRIPTION</span>
+        <span>PRICE</span>
+      </div>
+
+      <div
+        class="price-row"
+        *ngFor="let item of filteredItems">
+
+        <div class="item-info">
+          <span class="item-icon">
+            <i class="bi bi-bag"></i>
+          </span>
+          <span class="item-name">{{ item.name }}</span>
+        </div>
+
+        <span class="item-price">{{ item.price }}</span>
+      </div>
+
+      <!-- Empty Search -->
+      <div class="no-results" *ngIf="filteredItems.length === 0">
+        <i class="bi bi-search"></i>
+        <h4>No items found</h4>
+        <p>Try searching with another garment name.</p>
+      </div>
+
+      <div class="price-footer">
+        <i class="bi bi-info-circle"></i>
+        Prices may vary depending on fabric type and garment condition.
+      </div>
+
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="price-cta">
+      <div>
+        <h3>Need laundry service?</h3>
+        <p>Enjoy convenient doorstep pickup and delivery.</p>
+      </div>
+      <a (click)="bookPickupForm.openPopup()" class="price-cta-btn">
+        Book Now <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
 <app-book-pick-up-form></app-book-pick-up-form>
 <app-footer></app-footer>
