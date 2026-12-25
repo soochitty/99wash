@@ -29,73 +29,101 @@ mensClothes = [
   { name: 'Pants', price: '₹99 / ₹19' },
   { name: 'Joggers', price: '₹99 / ₹19' },
   { name: 'Jeans', price: '₹99 / ₹19' },
-  { name: 'Shorts', price: '₹79 / ₹19' },
-  { name: 'Kurta (S,M,L)', price: '₹99,₹149,₹199 / ₹49' },
-   { name: 'Kurta Pyjama Set', price: '₹149' },
-  { name: 'Pyjama', price: '₹99 / ₹69' },
-  { name: 'Designer Kurta', price: '₹149 / ₹69' },
-  { name: 'Lungis/Dhotis', price: '₹99 / ₹29' },
-  { name: 'Sweatshirt', price: '₹149 / ₹49' },
-  { name: 'Hoodie', price: '₹149 / ₹49' },
+  { name: 'Shorts', price: '₹99 / ₹19' },
+  { name: 'Kurta (S,M,L)', price: '₹99,₹149,₹199 / ₹49,79,99' },
+  { name: 'Pyjama', price: '₹99 / ₹19' },
+  { name: 'Designer Kurta', price: '₹199 / ₹79' },
+  { name: 'Lungis/Dhotis', price: '₹99 / ₹39' },
+  { name: 'Sweatshirt', price: '₹149,199 / ₹49,79' },
+  { name: 'Hoodie', price: '₹149,199 / ₹49,79' },
   { name: 'Waistcoat', price: '₹149 / ₹49' },
-  { name: 'Sweater', price: '₹149 / ₹49' },
-  { name: 'Jacket', price: '₹199 / ₹49' },
-  { name: 'Jacket (Heavy)', price: '₹249 / ₹69' },
-  { name: 'Blazer', price: '₹249 / ₹99' },
-  { name: 'Suit 2 Piece', price: '₹299' },
-  { name: 'Suit 3 Piece', price: '₹349' },
-  { name: 'Sherwani', price: '₹299 / ₹99' },
-  { name: 'Designer Sherwani', price: '₹399 / ₹149' },
-  { name: 'Winter Jacket', price: '₹249 / ₹49' },
-  { name: 'Leather Jacket', price: '₹399' },
+  { name: 'Sweater', price: '₹149,199,249 / ₹49,79' },
+  { name: 'Jacket', price: '₹199,249 / ₹49,99' },
+  { name: 'Jacket (Heavy)', price: '₹299,349 / ₹99,149' },
+  { name: 'Blazer', price: '₹299/349 / ₹99/149' },
+  { name: 'Suit 2 Piece', price: '₹349' },
+  { name: 'Suit 3 Piece', price: '₹449' },
+  { name: 'Sherwani', price: '₹299,399,449 / ₹99,149' },
+  { name: 'Designer Sherwani', price: '₹399,499,599 / ₹149' },
+  { name: 'Winter Jacket', price: '₹299,349 / ₹99,149' },
+  { name: 'Leather Jacket', price: '₹399,499,599' },
   { name: 'Kids Wear', price: '₹99 / ₹19' },
   { name: 'Tie', price: '₹99 / ₹19' },
   { name: 'Mufflers', price: '₹99 / ₹19' },
   { name: 'Cap', price: '₹99' },
-  { name: 'Hand Gloves', price: '₹99 / ₹19' }
+  { name: 'Hand Gloves', price: '₹99 / ₹19' },
+  // Shirt variants
+  { name: 'Shirt with Starch', price: '₹149/₹49' },
+  { name: 'Denim Shirt', price: '₹149/₹49' },
+
+  // T-shirt variants
+  { name: 'Full Sleeve T-Shirt', price: '₹149/₹39' },
+
+  // Bottom wear
+  { name: 'Cargo Pant', price: '₹99/₹19' },
+  { name: 'Track Pant', price: '₹99/₹19' },
+  // Kurta variants
+  { name: 'Short Kurta', price: '₹99/₹49' },
+  { name: 'Pathani', price: '₹199/₹79' },
+
+  // Suit and traditional wear
+  { name: 'Jodhpuri Suit', price: '₹399,499,599/₹99,149,199' },
+  // Accessories
+  { name: 'Socks Pair', price: '₹49' },
+  { name: 'Undergarment', price: '₹49' },
+  { name: 'Napkin', price: '₹49' },
+  { name: 'Puffer Gloves', price: '₹99' },
+  { name: 'Lohi / Pashmina Shawl', price: '₹149/₹199' },
+  { name: 'Backpack', price: '₹299,399,499' }
 ];
 
-
-womensClothes  = [
+womensClothes = [
   { name: 'Shirts/T-shirts', price: '₹99 / ₹19' },
   { name: 'Blouses', price: '₹99 / ₹29' },
-  { name: 'Designer Blouses', price: '₹149 / ₹49' },
+  { name: 'Designer Blouses', price: '₹149,199 / ₹49,99' },
   { name: 'Trousers', price: '₹99 / ₹19' },
   { name: 'Legging', price: '₹99 / ₹19' },
   { name: 'Jeans', price: '₹99 / ₹19' },
   { name: 'Pyjama', price: '₹99 / ₹19' },
-  { name: 'Kurta Plain', price: '₹99 / ₹39' },
-  { name: 'Kurta Heavy', price: '₹199 / ₹69' },
-  { name: 'Designer Kurta', price: '₹199 / ₹69' },
-   { name: 'Kurta Pyjama Set', price: '₹149' },
-  { name: 'Shorts/Skirts', price: '₹99 / ₹29' },
-  { name: 'Long Skirts', price: '₹149 / ₹49' },
+  { name: 'Kurta plain', price: '₹99 / ₹49' },
+  { name: 'Kurti', price: '₹99/149 / ₹49/79' },
+  { name: 'Kurta Heavy', price: '₹199/249 / ₹79/99' },
+  { name: 'Designer Kurta', price: '₹249,299 / ₹99,149' },
+  { name: 'Shorts/Skirts', price: '₹99,149 / ₹49,79' },
+  { name: 'Long Skirts', price: '₹149,199,249 / ₹49,79,99' },
   { name: 'Palazo', price: '₹99 / ₹39' },
   { name: 'Shrug', price: '₹149 / ₹49' },
   { name: 'Patticoat', price: '₹99 / ₹39' },
-  { name: 'Dupatta', price: '₹99 / ₹19' },
-  { name: 'Dupatta Heavy', price: '₹149 / ₹39' },
-  { name: 'Scarf', price: '₹99 / ₹19' },
-  { name: 'Shawl', price: '₹199 / ₹49' },
+  { name: 'Dupatta', price: '₹99 / ₹39' },
+  { name: 'Dupatta Heavy', price: '₹149 / ₹49' },
+  { name: 'Scarf', price: '₹99 / ₹39' },
+  { name: 'Shawl', price: '₹199,299 / ₹79,99' },
   { name: 'Night Gowns', price: '₹99 / ₹49' },
   { name: 'Gowns', price: '₹399 / ₹99' },
-  { name: 'Designer Gowns', price: '₹599 / ₹149' },
-  { name: 'One Piece', price: '₹99 / ₹49' },
-  { name: 'One Piece (Heavy)', price: '₹199 / ₹79' },
-  { name: 'Sweater', price: '₹99 / ₹49' },
-  { name: 'Hoodies', price: '₹149 / ₹49' },
-  { name: 'Jumpsuit', price: '₹199 / ₹49' },
-  { name: 'Blazer', price: '₹249 / ₹99' },
+  { name: 'Designer Gowns', price: '₹599,699,799 / ₹149,199' },
+  { name: 'One Piece', price: '₹99,149 / ₹49,79' },
+  { name: 'One Piece (Heavy)', price: '₹199,249 / ₹79,99' },
+  { name: 'Sweater', price: '₹99,149,199 / ₹49,79,99' },
+   { name: 'Hoodie', price: '₹149,199 / ₹49,79' },
+  { name: 'Jumpsuit', price: '₹199,249 / ₹79,99' },
+  { name: 'Blazer', price: '₹299/349 / ₹99/149' },
   { name: 'Leather Pant', price: '₹199 ' },
   { name: 'Overcoat', price: '₹399 / ₹99' },
-  { name: 'Saree', price: '₹199 / ₹99' },
-  { name: 'Designer Saree', price: '₹299 / ₹149' },
-  { name: 'Designer Saree (Heavy)', price: '₹399 / ₹199' },
-  { name: 'Gaghra', price: '₹299 / ₹149' },
-  { name: 'Designer Gaghra', price: '₹399 / ₹199' },
-  { name: 'Anarkali', price: '₹199 / ₹99' },
-  { name: 'Designer Anarkali', price: '₹299 / ₹149' },
-  { name: 'Vest', price: '₹49 / ₹19' }
+  { name: 'Saree', price: '₹299,349 / ₹99,149' },
+  { name: 'Designer Saree', price: '₹349,399,449 / ₹149' },
+  { name: 'Designer Saree (Heavy)', price: '₹399,499,599 / ₹199' },
+  { name: 'Gaghra', price: '₹399,499 / ₹199,249' },
+  { name: 'Designer Gaghra', price: '₹499,599,699 / ₹399' },
+  { name: 'Designer Gaghra (Heavy)', price: '₹799,999,1199 / ₹499' },
+  { name: 'Anarkali', price: '₹199,249 / ₹99' },
+  { name: 'Designer Anarkali', price: '₹299,399,499 / ₹149,199' },
+  { name: 'Vest', price: '₹49,99 / ₹19,49' },
+
+  { name: 'Backpack', price: '299,399,499' },
+    // Bags and accessories
+  { name: 'Handbag', price: '₹299,399,499' },
+  { name: 'Leather Handbag', price: '₹499,599,699' },
+  { name: 'Leather Belt', price: '149' }
 ];
 
 
@@ -131,14 +159,59 @@ houseHold  = [
   { name: 'Sofa Cleaning Onsite (1/2/3 Seater)', price: '₹500/₹950/₹1350' },
 ];
 
+kidsClothes = [
+
+  // Tops and Shirts
+  { name: 'Shirt', price: '₹79/19' },
+  { name: 'T-Shirt', price: '₹79/19' },
+  { name: 'Banian', price: '₹79/19' },
+  { name: 'Blouse/Top', price: '₹79/29' },
+  { name: 'Blouse Embroidery', price: '₹99/39' },
+  { name: 'Sweatshirt', price: '₹99/49' },
+  { name: 'Hoodie', price: '₹99|149/49|79' },
+  { name: 'Frock Top', price: '₹99|149|199/49|99' },
+
+  // Bottom Wear
+  { name: 'Pant / Pyjama', price: '₹79/₹19' },
+  { name: 'Jeans Kids', price: '₹79/₹19' },
+  { name: 'Shorts', price: '₹79/₹19' },
+  { name: 'Skirt', price: '₹99|149|199/₹49|99' },
+  { name: 'Plazo Heavy', price: '₹79/₹19' },
+  { name: 'Leggings', price: '₹79/₹19' },
+  { name: 'Track Pant', price: '₹79/₹19' },
+  { name: 'Dungaree', price: '₹99|149/₹29|49' },
+
+  // Dresses and Party Wear
+  { name: 'Dress', price: '₹199/₹79' },
+  { name: 'Dress Heavy', price: '₹299/₹149' },
+  { name: 'Frock', price: '₹199/₹79' },
+  { name: 'Kids Party Gown', price: '₹299/₹149' },
+
+  // Traditional Wear
+  { name: 'Kurta', price: '₹99/49' },
+  { name: 'Kurti', price: '₹99/₹49' },
+  { name: 'Lehenga', price: '₹299/₹149' },
+  { name: 'Designer Saree', price: '' },
+  { name: 'Dupatta', price: '₹79/₹39' },
+  { name: 'Waistcoat', price: '₹99|149/₹49/79' },
+  { name: 'Kids Blazer', price: '₹149|199/₹79|99' },
+
+  // Winter Wear
+  { name: 'Jacket', price: '₹99|149' },
+  { name: 'Kids Cloths', price: '₹99/₹49' },
+
+  // Other Items
+
+];
+
 footwear = [
   { name: 'Flipflops / Sandals', price: '₹199' },
-  { name: 'Sports Shoes', price: '₹299' },
-  { name: 'Sneakers/Canvas', price: '₹349' },
-  { name: 'Leather Shoes', price: '₹499' },
-  { name: 'Premium Sneakers', price: '₹399' },
+  { name: 'Sports Shoes', price: '₹299,349' },
+  { name: 'Sneakers/Canvas', price: '₹349,399' },
+  { name: 'Leather Shoes', price: '₹499,599,699' },
+  { name: 'Premium Sneakers', price: '₹399,499' },
   { name: 'Boots', price: '₹499' },
-   { name: 'Kids Shoes', price: '₹199' }
+   { name: 'Kids Shoes', price: '₹199,249' }
 ];
 
 
